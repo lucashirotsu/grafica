@@ -1,0 +1,11 @@
+{
+  "name": "meu-projeto",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/generate-config.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
